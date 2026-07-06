@@ -1,0 +1,8 @@
+env/
+__pycache__/
+*.pyc
+
+cassava-dashboard/node_modules/
+cassava-dashboard/.next/
+cassava-dashboard/.env.local
+cassava-dashboard/.env.*.local
